@@ -1,0 +1,32 @@
+{
+  "name": "etf-flow-radar",
+  "version": "2.1.0",
+  "description": "国家队 ETF 资金雷达 · 公开数据版：用腾讯行情、证券之星份额披露、证监会披露平台净值，估算 20 只宽基 ETF 的日度净申购，并生成单文件可视化页面",
+  "license": "MIT",
+  "keywords": [
+    "etf",
+    "a-share",
+    "fund-flow",
+    "data-visualization",
+    "echarts",
+    "china-stock-market"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "files": [
+    "app",
+    "pipeline",
+    "scripts",
+    "seed",
+    "server.js"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "refresh": "node pipeline/refresh-public.js",
+    "daily": "node pipeline/daily-public.js",
+    "build": "node scripts/build.js"
+  }
+}
