@@ -27,7 +27,7 @@
 环境要求：**Node.js ≥ 18**（无 npm 依赖，`npm install` 都不需要）。
 
 ```bash
-git clone https://github.com/<你的用户名>/etf-flow-radar.git
+git clone https://github.com/fangjian6617-bit/etf-flow-radar.git
 cd etf-flow-radar
 
 npm run refresh   # 抓取 20 只 ETF + 8 只指数的盘中行情，并重建页面
@@ -121,12 +121,14 @@ macOS 也可以用 `launchd` 定时调用同一个脚本。
 
 ## 可选：在线预览（GitHub Pages）
 
-仓库已包含 `.github/workflows/pages.yml`，把 `docs/` 发布为静态站点：
+本仓库已通过 `.github/workflows/pages.yml` 把 `docs/` 发布为静态站点，推送到 `main` 即自动部署：
+**https://fangjian6617-bit.github.io/etf-flow-radar/**
+
+Fork 后要启用同样的能力：
 
 1. 本地执行 `npm run refresh && npm run build`；
 2. 复制 `runtime/国家队ETF资金雷达.html` 到 `docs/index.html`；
-3. 推到 `main` 分支，在 **Settings → Pages → Source** 选择 **GitHub Actions**；
-4. 访问 `https://<你的用户名>.github.io/etf-flow-radar/`。
+3. 在 **Settings → Pages → Source** 选择 **GitHub Actions**，再推一次 `main`。
 
 线上页面是**静态快照**：图表可交互，但「刷新」按钮不可用（没有本机后台），需要最新数据请本地运行。
 
